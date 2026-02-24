@@ -1,0 +1,2 @@
+/dev/block/bootdevice/by-name/system /system ext4 ro,barrier=1 wait
+/dev/block/bootdevice/by-name/data /data f2fs nosuid,nodev wait,check

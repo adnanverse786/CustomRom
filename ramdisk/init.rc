@@ -1,0 +1,4 @@
+import /init.environ.rc
+
+on early-init
+    start ueventd

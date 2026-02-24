@@ -1,0 +1,5 @@
+<resources>
+    <bool name="config_enableAutoPowerModes">true</bool>
+    <integer name="config_lowMemoryKillerMinFreeKbytesAbsolute">16384</integer>
+    <bool name="config_showNavigationBar">true</bool>
+</resources>

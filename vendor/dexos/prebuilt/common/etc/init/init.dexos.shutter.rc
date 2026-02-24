@@ -1,0 +1,5 @@
+service dexos_shutter /system/bin/sh /system/bin/dexos_shutter.sh
+    class main
+    user system
+    group camera system
+    oneshot
