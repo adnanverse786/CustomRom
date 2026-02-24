@@ -1,0 +1,5 @@
+service dexos_gamespace /system/bin/sh /system/bin/dexos_gamespace.sh
+    class main
+    user system
+    group system
+    oneshot

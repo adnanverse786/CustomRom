@@ -1,0 +1,7 @@
+service dexos_perf /system/bin/sh /system/bin/dexos_perf.sh
+    class late_start
+    user root
+    oneshot
+
+on boot
+    start dexos_perf

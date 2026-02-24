@@ -1,0 +1,6 @@
+on post-fs-data
+    mkdir /data/dexos 0770 system system
+    restorecon_recursive /data/dexos
+
+on property:sys.boot_completed=1
+    setprop dexos.ready 1

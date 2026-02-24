@@ -1,0 +1,2 @@
+on init
+    mount_all /etc/recovery.fstab

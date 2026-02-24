@@ -1,0 +1,6 @@
+<permissions>
+    <privapp-permissions package="com.dexos.gamespace">
+        <permission name="android.permission.PACKAGE_USAGE_STATS"/>
+        <permission name="android.permission.CAMERA"/>
+    </privapp-permissions>
+</permissions>
